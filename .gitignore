@@ -1,0 +1,16 @@
+# Python files
+__pycache__/
+*.py[cod]
+*.egg-info
+build/
+dist/
+
+# Virtual environment
+.venv/
+
+# Models
+models/**/*.tflite
+models/**/*.dxnn
+
+# Videos
+videos/

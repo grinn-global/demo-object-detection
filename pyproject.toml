@@ -1,0 +1,27 @@
+[project]
+name = "object-detection"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "opencv-python",
+    "PyYAML",
+    "pyudev",
+]
+
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+object-detection = "object_detection.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["object_detection*"]
+
+[tool.setuptools.package-data]
+"object_detection" = [
+    "assets/*.png",
+    "platforms/genio/*.json"
+]

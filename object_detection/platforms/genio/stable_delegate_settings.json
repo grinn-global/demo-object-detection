@@ -1,0 +1,11 @@
+{
+    "stable_delegate_loader_settings": {
+      "delegate_name": "NeuronStableDelegate",
+      "delegate_path": "/usr/lib/libneuron_stable_delegate.so"
+    },
+    "mtk_neuron_settings": {
+      "execution_preference": PREFERENCE_SUSTAINED_SPEED,
+      "optimization_hints": [OPTIMIZATION_LOW_LATENCY],
+      "allow_fp16_precision_for_fp32": true
+    }
+}

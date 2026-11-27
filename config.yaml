@@ -1,0 +1,21 @@
+media:
+  camera:
+    usb:
+      source: 'auto'
+      resolution: [1920, 1080]
+      framerate: 30
+    csi:
+      source: 'csi0'
+      resolution: [1920, 1080]
+      framerate: 30
+  video:
+    source: 'videos/traffic.ts'
+    resolution: [1920, 1080]
+
+detector:
+  models:
+    tflite: "models/tflite"
+    deepx: "models/deepx"
+  labels: "models/coco-labels.txt"
+  conf_threshold: 0.25
+  iou_threshold: 0.4
